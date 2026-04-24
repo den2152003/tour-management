@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "target": "ES6",
+        "module": "commonjs",
+        "outDir": "./dist",
+        // "rootDir": "./src",
+        // "strict": true,
+        "removeComments": true, // loại bỏ comment khi biên dịch
+        "esModuleInterop": true // dùng import thay require
+    },
+}
